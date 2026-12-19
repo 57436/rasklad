@@ -15,7 +15,7 @@
 Заглушка err_handler — чтобы X-сервер не ронял программу при ошибках.
 
 Сборка:
-gcc rasklad.s -o rasklad -lX11 -lXi
+gcc linux-rasklad.s -o rasklad -lX11 -lXi
 Краткое руководство по управлению
 
 Запуск:
